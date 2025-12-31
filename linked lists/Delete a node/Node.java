@@ -11,7 +11,7 @@ class Node {
         }
         System.out.println("No. of elements in the linked list: " +count);
     }
-     static Node push(Node head, int newData){ //static method to insert a new node at the beginning
+    static Node push(Node head, int newData){ //static method to insert a new node at the beginning
             Node newNode = new Node();    // 1. Create new node object
             newNode.data = newData;       // 2. Set the data value
             newNode.next = head;          // 3. Link to existing list
@@ -39,7 +39,7 @@ while(temp != null && temp.data != key){
     temp = temp.next; //Move to next node
 }
 
-//We traverse whole liked list and did not find the key
+//We traverse whole linked list and did not find the key
 if(temp == null){
 return head; //key not found, return original/unchanged head
 }
